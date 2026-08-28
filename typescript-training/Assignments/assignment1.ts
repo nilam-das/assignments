@@ -52,8 +52,8 @@ let currentYear:number=2023
 console.log(`Current year is :${currentYear}`);
 
 //11.Number of followers on a social media platform: 1,000,000
-let followers:number=1_000_000
-console.log(`number of followers is:`,followers.toLocaleString())
+let followers:string="1,000,000"
+console.log(`number of followers is: ${followers}`);
 
 //12.Rating of a movie: 7.5
 let rating:number=7.5
