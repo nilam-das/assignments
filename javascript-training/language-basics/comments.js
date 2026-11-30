@@ -4,7 +4,7 @@
 
 //There are basically  two different typres of comments in JS.
 
-//1.Single-line comments
+//1.Single-line comments(Cntl+/)
 // single -line comments are written using two forward slashes(//)
 // Single -line comments are used to write information about simple data, Variable etc
 

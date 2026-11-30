@@ -1,0 +1,21 @@
+{
+    "web": {
+        "url": "https://accounts.creatio.com/login/alm",
+        "title":"Log in | Creatio"
+       
+    },
+    "db": {
+        "host": "localhost",
+        "port": 5432,
+        "user" : "your_username",
+        "password" : "Your_password",
+        "database" : "your_database"
+
+    },
+    "api" :{
+            "baseUrl": "http://localhost:4040"
+    },
+    "ai" :{
+        "baseUrl" : "http://localhost:5000"
+    }
+}
